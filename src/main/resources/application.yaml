@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: reservation
+  datasource:
+    url: jdbc:mysql://localhost:3306/flightreservation
+    username: root
+    password: 21031969
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+    show-sql: true
+server:
+  port: 9080
+
+jwt:
+  secret: ThisIsAVeryLongSecretKeyForHS512ThatMustBeAtLeast64BytesLongForSecurityPurposes!!
+  expiration-ms: 86400000
+  refresh-expiration-ms: 604800000
+
+tatkal:
+  window-open-hours: 24
+  window-close-hours: 4
+  fare-multiplier: 1.30
+  max-passengers-per-booking: 4
